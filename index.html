@@ -21,8 +21,8 @@
   --accent-dim:   rgba(252,188,1,.12);
   --accent-text:  #1e2327;
   --nav-h:        62px;
-  --r:            4px;
-  --r-sm:         4px;
+  --r:            14px;
+  --r-sm:         10px;
 }
 
 /* ── RESET ─────────────────────────────────────── */
@@ -45,7 +45,7 @@ code {
   font-size: .88em;
   background: rgba(233,237,245,.07);
   padding: .1em .35em;
-  border-radius: 4px;
+  border-radius: 5px;
   color: var(--muted-hi);
 }
 
@@ -103,7 +103,7 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 1.5rem); }
 .nav-links a {
   text-decoration: none; color: var(--muted);
   font-size: .875rem; font-weight: 600;
-  padding: .35rem .72rem; border-radius: 4px;
+  padding: .35rem .72rem; border-radius: 7px;
   transition: color .2s;
   position: relative;
 }
@@ -123,22 +123,12 @@ section[id] { scroll-margin-top: calc(var(--nav-h) + 1.5rem); }
   text-decoration: none;
   background: var(--accent); color: var(--accent-text);
   font-weight: 700; font-size: .85rem;
-  padding: .45rem 1.1rem; border-radius: 4px;
+  padding: .45rem 1.1rem; border-radius: 100px;
   transition: background .18s, box-shadow .18s; white-space: nowrap;
   box-shadow: 0 2px 14px rgba(252,188,1,.3);
   letter-spacing: .01em;
 }
 .nav-cta:hover { background: var(--accent-hover); box-shadow: 0 2px 22px rgba(252,188,1,.45); }
-.nav-actions { display: flex; align-items: center; gap: .5rem; }
-.nav-doc-btn {
-  text-decoration: none;
-  color: var(--muted); font-size: .85rem; font-weight: 600;
-  padding: .38rem .85rem; border-radius: 4px;
-  border: 1px solid rgba(233,237,245,.18);
-  transition: color .18s, border-color .18s, background .18s;
-  white-space: nowrap;
-}
-.nav-doc-btn:hover { color: var(--text); border-color: rgba(233,237,245,.38); background: rgba(233,237,245,.05); }
 
 /* ── TYPOGRAPHY ────────────────────────────────── */
 h1 {
@@ -202,12 +192,12 @@ h3 { font-size: 1.05rem; font-weight: 700; }
 .hero-shell {
   border: 1px solid rgba(252,188,1,.18);
   background: linear-gradient(165deg, rgba(46,52,59,.82), rgba(30,35,39,.96));
-  border-radius: 4px; padding: 1.8rem;
+  border-radius: 18px; padding: 1.8rem;
   box-shadow: 0 0 80px rgba(252,188,1,.06), 0 24px 60px rgba(0,0,0,.45);
 }
 .hero-badge {
   display: inline-flex; align-items: center; gap: .45rem;
-  padding: .28rem .75rem; border-radius: 4px;
+  padding: .28rem .75rem; border-radius: 100px;
   border: 1px solid rgba(252,188,1,.32);
   background: rgba(252,188,1,.09);
   color: var(--accent); font-size: .8rem; font-weight: 700;
@@ -292,7 +282,7 @@ h1.hero-title em {
 }
 .solution-list li {
   display: flex; align-items: flex-start; gap: .6rem;
-  padding: .65rem .9rem; border-radius: 4px;
+  padding: .65rem .9rem; border-radius: 10px;
   background: rgba(252,188,1,.06);
   border: 1px solid rgba(252,188,1,.15);
   color: var(--text); font-size: .94rem; font-weight: 600;
@@ -318,7 +308,7 @@ h1.hero-title em {
 .benefit-icon {
   width: 44px; height: 44px;
   display: flex; align-items: center; justify-content: center;
-  background: var(--accent-dim); border-radius: 4px; margin-bottom: .9rem;
+  background: var(--accent-dim); border-radius: 12px; margin-bottom: .9rem;
 }
 .benefit-card h3 { color: var(--text); margin-bottom: .5rem; }
 .benefit-card p { color: var(--muted); font-size: .95rem; line-height: 1.62; }
@@ -366,7 +356,7 @@ h1.hero-title em {
 .app-card:hover { border-color: rgba(252,188,1,.28); transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,.22); }
 .app-icon {
   width: 52px; height: 52px; background: #fff;
-  border-radius: 4px; padding: .38rem;
+  border-radius: 13px; padding: .38rem;
   display: inline-flex; align-items: center; justify-content: center;
   flex-shrink: 0;
 }
@@ -383,7 +373,7 @@ h1.hero-title em {
 .yaml-section { position: relative; z-index: 1; padding: 0 0 3rem; }
 .editor-shell {
   border: 1px solid rgba(233,237,245,.14);
-  border-radius: 4px; overflow: hidden;
+  border-radius: 14px; overflow: hidden;
   background: #171b1f; margin-top: 1.8rem;
 }
 .editor-topbar {
@@ -428,7 +418,7 @@ h1.hero-title em {
 .tech-card:hover { border-color: rgba(252,188,1,.28); transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,.22); }
 .tech-badge {
   display: inline-flex; align-items: center;
-  padding: .27rem .6rem; border-radius: 4px;
+  padding: .27rem .6rem; border-radius: 7px;
   background: var(--accent-dim); color: var(--accent);
   font-weight: 800; letter-spacing: .04em; font-size: .74rem;
 }
@@ -559,7 +549,7 @@ main > section + section { margin-top: 1.5rem; }
 .csources-row { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
 .csrc {
   display: inline-flex; align-items: center; gap: .38rem;
-  padding: .36rem .78rem; border-radius: 4px;
+  padding: .36rem .78rem; border-radius: 8px;
   font-size: .85rem; font-weight: 700;
 }
 .csrc-doc   { background: rgba(100,160,255,.13); color: #8ec5ff; border: 1px solid rgba(100,160,255,.22); }
@@ -580,20 +570,20 @@ main > section + section { margin-top: 1.5rem; }
   width: 100%; max-width: 580px;
   border: 1px solid rgba(252,188,1,.3);
   background: linear-gradient(155deg, rgba(252,188,1,.09), rgba(28,33,37,.94));
-  border-radius: 4px; padding: .9rem 1.5rem; text-align: center;
+  border-radius: 13px; padding: .9rem 1.5rem; text-align: center;
 }
 .concept-base-title { font-weight: 800; font-size: .96rem; color: var(--accent); letter-spacing: .04em; }
 .concept-base-sub { margin-top: .3rem; font-size: .8rem; color: var(--muted); line-height: 1.5; }
 .concept-outputs-row { display: flex; flex-wrap: wrap; justify-content: center; gap: .42rem; }
 .cout {
   display: inline-flex; align-items: center; padding: .32rem .7rem;
-  border-radius: 4px; font-size: .82rem; font-weight: 700;
+  border-radius: 7px; font-size: .82rem; font-weight: 700;
   background: rgba(100,220,160,.12); color: #7ddcaa; border: 1px solid rgba(100,220,160,.22);
 }
 .concept-ai-row { display: flex; flex-wrap: wrap; justify-content: center; gap: .38rem; margin-top: .5rem; }
 .cai {
   display: inline-flex; align-items: center; padding: .28rem .65rem;
-  border-radius: 4px; font-size: .78rem; font-weight: 700;
+  border-radius: 7px; font-size: .78rem; font-weight: 700;
   background: var(--accent-dim); color: var(--accent); border: 1px solid rgba(252,188,1,.2);
 }
 
@@ -638,7 +628,7 @@ main > section + section { margin-top: 1.5rem; }
   display: flex; align-items: center; gap: .6rem; margin-bottom: 1rem;
 }
 .usecase-badge {
-  padding: .25rem .7rem; border-radius: 4px;
+  padding: .25rem .7rem; border-radius: 100px;
   font-size: .76rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase;
 }
 .usecase-badge.perso {
@@ -653,7 +643,7 @@ main > section + section { margin-top: 1.5rem; }
 .usecase-card {
   border: 1px solid var(--border);
   background: linear-gradient(170deg, rgba(46,52,59,.6), rgba(35,40,44,.85));
-  border-radius: 4px; padding: 1rem 1.1rem;
+  border-radius: 11px; padding: 1rem 1.1rem;
   display: flex; gap: .85rem; align-items: flex-start;
   transition: border-color .22s, transform .22s, box-shadow .22s;
 }
@@ -662,14 +652,14 @@ main > section + section { margin-top: 1.5rem; }
   font-size: 1.4rem; line-height: 1.1; flex-shrink: 0;
   width: 38px; height: 38px;
   display: flex; align-items: center; justify-content: center;
-  background: rgba(233,237,245,.05); border-radius: 4px;
+  background: rgba(233,237,245,.05); border-radius: 9px;
 }
 .usecase-card h4 { font-size: .95rem; font-weight: 700; color: var(--text); margin: 0 0 .22rem; }
 .usecase-card p { font-size: .86rem; color: var(--muted); margin: 0 0 .45rem; line-height: 1.52; }
 .usecase-apps { display: flex; gap: .3rem; flex-wrap: wrap; }
 .usecase-app-tag {
   font-size: .72rem; font-weight: 700; padding: .15rem .45rem;
-  border-radius: 4px; background: var(--accent-dim); color: var(--accent);
+  border-radius: 5px; background: var(--accent-dim); color: var(--accent);
 }
 
 /* ── FORMATS VISUAL ────────────────────────────── */
@@ -696,7 +686,7 @@ main > section + section { margin-top: 1.5rem; }
 .fmt-pills { display: flex; flex-wrap: wrap; gap: .32rem; margin-bottom: .75rem; }
 .fpill {
   display: inline-flex; align-items: center; padding: .26rem .58rem;
-  border-radius: 4px; font-size: .76rem; font-weight: 700; letter-spacing: .01em;
+  border-radius: 6px; font-size: .76rem; font-weight: 700; letter-spacing: .01em;
 }
 .fpill-doc  { background: rgba(100,160,255,.14); color: #8ec5ff; border: 1px solid rgba(100,160,255,.24); }
 .fpill-img  { background: rgba(200,130,255,.14); color: #d4a0ff; border: 1px solid rgba(200,130,255,.24); }
@@ -709,7 +699,7 @@ main > section + section { margin-top: 1.5rem; }
   display: flex; align-items: center; gap: .5rem;
   font-size: .78rem; font-weight: 600; color: var(--muted);
   margin: .15rem 0 .75rem; padding: .38rem .65rem;
-  background: rgba(233,237,245,.04); border-radius: 4px;
+  background: rgba(233,237,245,.04); border-radius: 8px;
   border: 1px solid var(--border);
 }
 .fmt-arrow svg { flex-shrink: 0; opacity: .7; }
@@ -784,7 +774,7 @@ main > section + section { margin-top: 1.5rem; }
 .pricing-suite-card {
   margin-top: 1rem;
   border: 1px solid rgba(252,188,1,.42);
-  border-radius: 4px;
+  border-radius: 18px;
   background: linear-gradient(165deg, rgba(252,188,1,.1), rgba(35,40,44,.97));
   box-shadow: 0 0 60px rgba(252,188,1,.09), 0 16px 40px rgba(0,0,0,.35);
   padding: 1.5rem;
@@ -824,7 +814,7 @@ main > section + section { margin-top: 1.5rem; }
   align-items: center;
   gap: .45rem;
   padding: .35rem .75rem;
-  border-radius: 4px;
+  border-radius: 999px;
   background: rgba(252,188,1,.14);
   border: 1px solid rgba(252,188,1,.3);
   color: var(--accent);
@@ -892,10 +882,7 @@ main > section + section { margin-top: 1.5rem; }
       <li><a href="#pricing">Tarifs</a></li>
       <li><a href="#author">Contact</a></li>
     </ul>
-    <div class="nav-actions">
-      <a href="../HELP/index.html" class="nav-doc-btn">Aide</a>
-      <a href="#pricing" class="nav-cta">Acheter</a>
-    </div>
+    <a href="#pricing" class="nav-cta">Acheter</a>
   </div>
 </nav>
 
@@ -1254,7 +1241,7 @@ main > section + section { margin-top: 1.5rem; }
       <div class="flow-step">
         <div class="flow-num">01</div>
         <h3>Collecte</h3>
-        <p>Greffier capture l'audio en tray (micro ou loopback) — et se déclenche automatiquement sur les appels Slack et les réunions Jitsi. Scribe ingère documents et images via l'Explorateur Windows (clic droit).</p>
+        <p>Greffier capture l'audio en tray (micro ou loopback). Scribe ingère documents et images via l'Explorateur Windows (clic droit).</p>
         <span class="flow-tag">Greffier · Scribe</span>
       </div>
       <div class="flow-step">
@@ -1359,7 +1346,6 @@ main > section + section { margin-top: 1.5rem; }
         <p class="app-desc">Enregistrement et transcription audio 100 % locale en mode tray, avec sortie MP3 + sidecar YAML directement indexable par Archiviste.</p>
         <ul class="app-features">
           <li>Capture simultanée micro et loopback système, gestion de sessions, reprise après incident</li>
-          <li><strong>Déclenchement automatique</strong> — démarre et arrête l'enregistrement dès qu'un appel Slack ou une visioconférence Jitsi est détecté, sans intervention manuelle</li>
           <li>Transcription hors-ligne via Whisper.cpp — aucun envoi réseau, aucun compte requis</li>
           <li>Diarisation optionnelle via tinydiarize (–tdrz) pour distinguer les locuteurs</li>
           <li>Exports par session : MP3 (converti via Windows Media Foundation), TXT, SRT + sidecar YAML</li>
@@ -1589,8 +1575,6 @@ main > section + section { margin-top: 1.5rem; }
         <div class="fmt-pills">
           <span class="fpill fpill-audio">Micro WASAPI</span>
           <span class="fpill fpill-audio">Loopback système</span>
-          <span class="fpill fpill-audio">Slack (auto)</span>
-          <span class="fpill fpill-audio">Jitsi (auto)</span>
         </div>
 
         <div class="fmt-arrow">
@@ -1676,7 +1660,6 @@ main > section + section { margin-top: 1.5rem; }
         <div class="pricing-app-price">40&nbsp;&euro; <small>licence perpétuelle</small></div>
         <ul class="pricing-app-features">
           <li>Capture audio micro + loopback en local</li>
-          <li>Déclenchement automatique sur appels Slack et Jitsi</li>
           <li>Transcription hors-ligne via Whisper.cpp</li>
           <li>Exports MP3, TXT, SRT et sidecar YAML</li>
         </ul>
